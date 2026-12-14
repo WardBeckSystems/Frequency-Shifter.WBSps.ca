@@ -1,0 +1,17 @@
+# Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca).
+# The M428 Frequency Shifter's DSP: a single-sideband shift of every frequency by the same hertz, with the insert's JSON settings.
+# Its own workspace: the Ward-Beck Plugin-Core inserts (wbs-inserts) take it by git URL (WBSps.ca/.cargo/config.toml
+# points it at the Tap's clone) and the Audio Tap runs it as a rack module.
+#   cargo test     (in this folder)
+[package]
+name = "wbs-frequency-shifter"
+version = "26.12.13"
+edition = "2021"
+license = "Apache-2.0"
+description = "Ward-Beck M428 Frequency Shifter: single-sideband shift -2000 ... +2000 Hz (a 90-degree all-pass pair, a quadrature oscillator), MIX"
+publish = false
+
+[workspace]
+
+[dependencies]
+serde_json = "1"
