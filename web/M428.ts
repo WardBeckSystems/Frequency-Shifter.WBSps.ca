@@ -19,16 +19,21 @@ import { dotName } from '../../src/views/xtm/lib/dot-name';
 /** The width of the panel and its centre line, mm. Why: one module wide. */
 const W = 55.49, C = W / 2;
 
+/**
+ * The knob caps, one colour per kind of parameter, the same on every new DSP face (user, 2026-12-13: "give the
+ * parameters coloured knob caps"): time yellow, level / mix / threshold white, feedback red, rate / depth green,
+ * frequency amber; ratio, range and pan stay black (shape, like Q on the equalisers).
+ */
 /** The M428 panel. Why: the faces are data (src/modules/insert-face.ts). */
 const PANEL: Panel = {
   w: W, top: 196, bottom: 20,
   items: [
     { kind: 'html', key: 'shift', at: [C, 182], w: 52 },
-    { kind: 'knob', key: 'shift_hz', label: 'SHIFT', at: [C, 152], d: 18, barrel: true, min: -2000, max: 2000, step: 10, unit: 'Hz', ticks: 9, scale: [[-2000, '-2k'], [-1000, '-1k'], [0, '0'], [1000, '+1k'], [2000, '+2k']] },
+    { kind: 'knob', key: 'shift_hz', cap: 'amber', label: 'SHIFT', at: [C, 152], d: 18, barrel: true, min: -2000, max: 2000, step: 10, unit: 'Hz', ticks: 9, scale: [[-2000, '-2k'], [-1000, '-1k'], [0, '0'], [1000, '+1k'], [2000, '+2k']] },
     { kind: 'text', at: [C, 131], s: 'SHIFT Hz', size: 2.4 },
     { kind: 'html', key: 'fine', at: [C, 114], w: 50 },
     { kind: 'text', at: [C, 103], s: 'FINE Hz', size: 2 },
-    { kind: 'knob', key: 'mix_pct', label: 'MIX', at: [C, 84], d: 12, min: 0, max: 100, step: 1, unit: '%', ticks: 5, scale: [[0, 'DRY'], [50, '50'], [100, 'WET']] },
+    { kind: 'knob', key: 'mix_pct', cap: 'white', label: 'MIX', at: [C, 84], d: 12, min: 0, max: 100, step: 1, unit: '%', ticks: 5, scale: [[0, 'DRY'], [50, '50'], [100, 'WET']] },
     { kind: 'text', at: [C, 72], s: 'MIX %', size: 2 },
     // A piece of masking tape, as every module of the REVERB rack (user, 2026-12-10: "masking tape on each of these").
     { kind: 'html', key: 'tape', at: [C, 56], w: 44 },
