@@ -1,6 +1,6 @@
 {
   "views": [
-    {"view": "reverb", "minModules": 30, "models": ["M428"]}
+    {"view": "reverb", "tab": 3, "minModules": 8, "models": ["M428"]}
   ],
   "rust": {"crates": ["wbs-frequency-shifter"]},
   "api": [
