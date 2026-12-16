@@ -3,7 +3,7 @@
 A frequency shifter for the Ward-Beck XTM and the Ward-Beck Audio Tap: every frequency of the input moved by the same number of hertz (one sideband; not a pitch shift). A few hertz up calms a ringing PA, a pass-by sounds like one, large shifts are an effect.
 
 A free number in the M42x range. From the DSP Modules Audit of 2026-12-13 (2026|59), item 3.4
-([XTM.WBSps.ca#141](https://github.com/WardBeckSystems/XTM.WBSps.ca/issues/141)); it stands in the XTM's REVERB rack 3 (EFFECTS ▸ REVERB).
+([XTM.WBSps.ca#141](https://github.com/WardBeckSystems/XTM.WBSps.ca/issues/141)); it stands in the XTM's REVERB bucket 3 (EFFECTS ▸ REVERB).
 
 ## Controls
 
@@ -24,7 +24,7 @@ Meters: `shift_hz`, `lamp`.
 ## Layout
 
 - `rust/`: the DSP, crate `wbs-frequency-shifter` (its own workspace). Ward-Beck-Plugin-Core's inserts take it by git URL as the
-  insert `M428`; the Audio Tap runs it in its racks (`/api/racks`, ids `M428`, `M428.2` …, output
+  insert `M428`; the Audio Tap runs it in its buckets (`/api/racks`, ids `M428`, `M428.2` …, output
   `<source>.FreqShifted`).
 - `web/M428.ts`: the face, for the XTM.
 - [TEST.md](TEST.md), [test/module-test.json](test/module-test.json): the tests.
