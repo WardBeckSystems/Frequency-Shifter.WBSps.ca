@@ -36,12 +36,12 @@ Hold the model number M428 for 0.6 s: the board opens.
 <!-- made:use -->
 Open the XTM at [#reverb-3](https://xtm.wbsps.ca/#reverb-3). The [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap) must run on the same computer.
 
-1. PUSH the bottom screw to open RECEIVER.
-2. PICK the source at RECEIVER.
+1. PUSH the bottom screw. PICK the source.
+2. PUSH the screw again to close it.
 3. TURN SHIFT for steps of 10 Hz.
 4. PUSH a FINE key for small steps.
 5. TURN MIX to WET.
-6. LISTEN: each tone moves by that many hertz.
+6. LISTEN at an M470W: PICK the .FreqShifted flow.
 <!-- /made:use -->
 
 The red screen shows the exact shift.
