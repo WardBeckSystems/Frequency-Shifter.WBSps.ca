@@ -3,7 +3,7 @@
 <!-- made:top -->
 | Module | What it does | Live module | Archive document | Core code |
 |---|---|---|---|---|
-| **M428 Frequency Shifter** | MOVES ALL FREQUENCIES BY THE SAME HERTZ | [#reverb-3](https://xtm.wbsps.ca/#reverb-3) | new module | [wbs-frequency-shifter](https://github.com/WardBeckSystems/Frequency-Shifter.WBSps.ca/tree/main/rust/src) |
+| **M428 Frequency Shifter** | MOVES ALL FREQUENCIES BY THE SAME HERTZ | [#reverb-3](https://xtm.wbsps.ca/#reverb-3) | new module | [wbs-frequency-shifter](https://github.com/WardBeckSystems/M428-Frequency-Shifter.WBSps.ca/tree/main/rust/src) |
 <!-- /made:top -->
 
 A frequency shifter for the Ward-Beck XTM and the Ward-Beck Audio Tap: every frequency of the input moved by the same number of hertz (one sideband; not a pitch shift). A few hertz up calms a ringing PA, a pass-by sounds like one, large shifts are an effect.
@@ -141,7 +141,7 @@ All of them, with their values now: `GET /api/params`.
 <!-- made:hooks -->
 ### DSP and engine
 
-Crate [`wbs-frequency-shifter`](https://github.com/WardBeckSystems/Frequency-Shifter.WBSps.ca/tree/main/rust/src). The code states no latency.
+Crate [`wbs-frequency-shifter`](https://github.com/WardBeckSystems/M428-Frequency-Shifter.WBSps.ca/tree/main/rust/src). The code states no latency.
 
 | Public item | What it does |
 |---|---|
@@ -174,7 +174,7 @@ In `Cargo.toml`:
 
 ```toml
 [dependencies]
-wbs-frequency-shifter = { git = "https://github.com/WardBeckSystems/Frequency-Shifter.WBSps.ca" }
+wbs-frequency-shifter = { git = "https://github.com/WardBeckSystems/M428-Frequency-Shifter.WBSps.ca" }
 ```
 
 The example [rust/examples/use_it.rs](rust/examples/use_it.rs):
