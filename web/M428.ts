@@ -5,9 +5,9 @@
  * shifts are an effect. The DSP is this repo's rust/ (wbs-frequency-shifter), the insert "M428" of
  * Ward-Beck-Plugin-Core, run by the Audio Tap (/api/racks); its output flow is `<source>.FreqShifted`.
  *
- *   +5.00 HZ          the red screen: SHIFT, exact (COARSE + FINE)
- *   COARSE            −2000 … +2000 Hz, the big knob (10 Hz steps)
- *   FINE · MIX        the shift to the hundredth: ▲ ▼ keys of 1 and 0.01 Hz · dry … wet
+ *   +5.00 HZ          the red screen: SHIFT, exact
+ *   SHIFT             −2000 … +2000 Hz, the big knob (10 Hz steps)
+ *   FINE · MIX        the shift to the hundredth: ▲ ▼ keys of 1, 0.1 and 0.01 Hz · dry … wet
  *   the tape · IN     the masking tape of the REVERB rack; the red key, in / out
  *
  * Why a separate file: each module face has its own file. Used by: XTM src/views/reverb-view.ts (REVERB rack 3).

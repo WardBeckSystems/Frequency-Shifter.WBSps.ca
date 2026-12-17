@@ -1,0 +1,23 @@
+{
+  "modules": [
+    {
+      "model": "M428",
+      "name": "Frequency Shifter",
+      "does": "MOVES ALL FREQUENCIES BY THE SAME HERTZ",
+      "view": "reverb",
+      "archive": null,
+      "from": null,
+      "core": { "repo": "WardBeckSystems/Frequency-Shifter.WBSps.ca", "path": "rust/src", "crate": "wbs-frequency-shifter" },
+      "engine": { "plugin": "racks", "device": "M428.*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the bottom screw to open RECEIVER.",
+        "PICK the source at RECEIVER.",
+        "TURN SHIFT for steps of 10 Hz.",
+        "PUSH a FINE key for small steps.",
+        "TURN MIX to WET.",
+        "LISTEN: each tone moves by that many hertz."
+      ]
+    }
+  ]
+}

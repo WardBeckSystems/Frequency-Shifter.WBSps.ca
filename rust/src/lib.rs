@@ -6,7 +6,7 @@
 //! A free number in the M42x range (DSP Modules Audit 2026-12-13, 2026|59, item 3.4, XTM.WBSps.ca#141; user,
 //! 2026-12-13: "use WBS catalogue model numbers", "each deserves its own repo"). This repo's DSP, wrapped as an insert
 //! by Ward-Beck-Plugin-Core (`inserts/src/repo_modules.rs`) and run by the Audio Tap's racks; the face stands in the
-//! XTM's REVERB rack 2 (EFFECTS ▸ REVERB).
+//! XTM's REVERB bucket 3 (EFFECTS ▸ REVERB).
 //!
 //! The signal, per channel:
 //!
@@ -23,8 +23,10 @@
 
 use serde_json::{json, Map, Value};
 
-/// The ranges of the controls. Why: `set` checks each against them, and the face draws them.
+// The ranges of the controls (lowest, highest). Why: `set` checks each against them, and the face draws them.
+/// The range of SHIFT, Hz.
 pub const SHIFT_HZ: (f32, f32) = (-2000.0, 2000.0);
+/// The range of MIX, %: 0 dry, 100 wet.
 pub const MIX_PCT: (f32, f32) = (0.0, 100.0);
 
 /// The all-pass coefficients of the two chains (a, before squaring). Why: 90° apart over the audio band.
