@@ -70,7 +70,7 @@ Meters: `shift_hz`, `lamp`.
 | M428 | in | any MXL flow (RECEIVER) | 1 … 64 | the rate of the flow |
 | M428 | out | `wbs-rack-m428`, named `<source>.FreqShifted` | as the input | as the input |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m428/shift_hz` is `GetRacksM428ShiftHz` and `SetRacksM428ShiftHz`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m428/shift_hz` is `GetRacksM428ShiftHz` and `SetRacksM428ShiftHz`; by OSC, the address `/racks/m428/shift_hz`.
 <!-- /made:io -->
 
 ## API
