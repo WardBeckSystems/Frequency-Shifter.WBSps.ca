@@ -22,7 +22,7 @@ const W = 55.49, C = W / 2;
 
 /**
  * The knob caps, one colour per kind of parameter, the same on every new DSP face (user, 2026-12-13: "give the
- * parameters coloured knob caps"): time yellow, level / mix / threshold white, feedback red, rate / depth green,
+ * parameters coloured knob caps"): time orange, level / mix / threshold white, feedback red, rate / depth green,
  * frequency amber; ratio, range and pan stay black (shape, like Q on the equalisers).
  */
 /** The M428 panel. Why: the faces are data (src/modules/insert-face.ts). */
@@ -35,7 +35,7 @@ const PANEL: Panel = {
     { kind: 'html', key: 'fine', at: [C, 114], w: 50 },
     { kind: 'text', at: [C, 103], s: 'FINE Hz', size: 2 },
     { kind: 'knob', key: 'mix_pct', cap: 'white', label: 'MIX', at: [C, 84], d: 12, min: 0, max: 100, step: 1, unit: '%', ticks: 5, scale: [[0, 'DRY'], [50, '50'], [100, 'WET']] },
-    { kind: 'text', at: [C, 72], s: 'MIX %', size: 2 },
+    { kind: 'text', at: [C, 70], s: 'MIX %', size: 2 },
     // A piece of masking tape, as every module of the REVERB rack (user, 2026-12-10: "masking tape on each of these").
     { kind: 'html', key: 'tape', at: [C, 56], w: 44 },
     // key, a line, the lamp in a row as on the EQ (user, 2026-12-14: "button line.... light line the eq")
